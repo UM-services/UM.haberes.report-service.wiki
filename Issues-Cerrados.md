@@ -1,0 +1,252 @@
+# Issues Cerrados - Servicio de Reportes
+
+## #22: 21 implementación de documentación automática y GitHub pages
+**Creado:** 2025-02-16T16:30:09+00:00
+**Cerrado:** 2025-02-16T16:30:19+00:00
+
+Sin descripción
+
+---
+
+## #21: Implementación de Documentación Automática y GitHub Pages
+**Creado:** 2025-02-16T13:46:42+00:00
+**Cerrado:** 2025-02-16T16:30:20+00:00
+
+**Milestone:** Documentación
+
+**Labels:** documentation, enhancement
+
+## Implementación de Documentación Automática y GitHub Pages
+
+### Descripción
+Se requiere implementar un sistema de documentación automática usando GitHub Pages y Wiki, que se mantenga actualizado con los cambios del proyecto, issues y milestones.
+
+### Tareas
+- [x] Configurar GitHub Actions workflow para GitHub Pages
+- [x] Implementar scripts Python para:
+  - Recolección de datos de GitHub (issues y milestones)
+  - Generación de documentación
+  - Actualización automática de Wiki
+- [x] Configurar Jekyll para GitHub Pages
+- [x] Actualizar README con información detallada del proyecto
+- [x] Actualizar banner del servicio
+- [x] Actualizar dependencias del proyecto
+
+### Archivos Afectados
+- `.github/workflows/pages.yml`
+- `README.md`
+- `docs/_config.yml`
+- `docs/index.md`
+- `scripts/fetch_github_data.py`
+- `scripts/generate_docs.py`
+- `scripts/generate_wiki.py`
+- `src/main/resources/banner.txt`
+- `pom.xml`
+
+### Beneficios
+- Documentación actualizada automáticamente
+- Mejor visibilidad del estado del proyecto
+- Integración continua con GitHub Pages
+- Mantenimiento automático de Wiki
+- Mejor experiencia para desarrolladores y usuarios
+
+### Tipo
+✨ Feature
+
+### Etiquetas sugeridas
+- documentation
+- automation
+- github-pages
+- enhancement
+
+---
+
+## #20: Add totales generales
+**Creado:** 2025-01-16T10:35:17+00:00
+**Cerrado:** 2025-01-16T10:35:26+00:00
+
+Sin descripción
+
+---
+
+## #19: build(deps): bump spring-boot-starter-parent from 3.4.0 to 3.4.1
+**Creado:** 2024-12-29T00:53:25+00:00
+**Cerrado:** 2024-12-29T00:53:38+00:00
+
+Sin descripción
+
+---
+
+## #18: Actualización de Spring Boot a la versión 3.4.1
+**Creado:** 2024-12-29T00:52:32+00:00
+**Cerrado:** 2024-12-29T00:53:39+00:00
+
+**Labels:** enhancement
+
+## 📦 Actualización de Spring Boot a la versión 3.4.1
+
+### Descripción
+Actualización de la versión de Spring Boot de 3.4.0 a 3.4.1 en el archivo `pom.xml`.
+
+### Cambios realizados
+- Se modificó la versión del `spring-boot-starter-parent` de `3.4.0` a `3.4.1`
+
+### Motivación
+Mantener el proyecto actualizado con la última versión de Spring Boot para beneficiarnos de:
+- Correcciones de bugs
+- Mejoras de seguridad
+- Optimizaciones de rendimiento
+
+### Tipo de cambio
+- [x] Actualización de dependencia
+- [ ] Nueva funcionalidad
+- [ ] Corrección de bug
+- [ ] Documentación
+
+### Checklist
+- [ ] Ejecutar suite de tests
+- [ ] Verificar que la aplicación inicia correctamente
+- [ ] Revisar logs en busca de errores
+- [ ] Actualizar documentación si es necesario
+
+### Referencias
+- [Spring Boot 3.4.1 Release Notes](https://github.com/spring-projects/spring-boot/releases/tag/v3.4.1)
+
+---
+
+## #17: Upgrading versions spring boot 3.4.0 - spring cloud 2024.0.0 - spring…
+**Creado:** 2024-12-06T07:57:19+00:00
+**Cerrado:** 2024-12-06T07:57:26+00:00
+
+…doc 2.7.0
+
+---
+
+## #16: Upgrading versions
+**Creado:** 2024-11-16T15:38:49+00:00
+**Cerrado:** 2024-11-16T15:38:58+00:00
+
+Sin descripción
+
+---
+
+## #15: Upgrading versions
+**Creado:** 2024-10-02T09:11:06+00:00
+**Cerrado:** 2024-10-02T09:11:13+00:00
+
+Sin descripción
+
+---
+
+## #14: Configuration changed
+**Creado:** 2024-09-11T18:31:03+00:00
+**Cerrado:** 2024-09-11T18:31:13+00:00
+
+Sin descripción
+
+---
+
+## #13: Thining Dockerfile
+**Creado:** 2024-09-09T07:55:58+00:00
+**Cerrado:** 2024-09-09T07:56:04+00:00
+
+Sin descripción
+
+---
+
+## #12: Updating maven dependencies
+**Creado:** 2024-08-08T23:43:52+00:00
+**Cerrado:** 2024-08-08T23:43:58+00:00
+
+Sin descripción
+
+---
+
+## #11: Update README.md
+**Creado:** 2024-08-08T23:43:38+00:00
+**Cerrado:** 2024-08-08T23:43:44+00:00
+
+Sin descripción
+
+---
+
+## #10: Report cursos docentes sent to report-service
+**Creado:** 2024-07-28T23:59:16+00:00
+**Cerrado:** 2024-07-28T23:59:22+00:00
+
+Sin descripción
+
+---
+
+## #9: Pipeline improved
+**Creado:** 2024-07-27T16:50:29+00:00
+**Cerrado:** 2024-07-27T16:50:34+00:00
+
+Sin descripción
+
+---
+
+## #8: other attempt with new maven.yml, this time using correct name for de…
+**Creado:** 2024-07-22T11:28:58+00:00
+**Cerrado:** 2024-07-22T11:29:02+00:00
+
+…ployment
+
+---
+
+## #7: other attempt with new maven.yml, this time with -
+**Creado:** 2024-07-22T11:25:17+00:00
+**Cerrado:** 2024-07-22T11:25:24+00:00
+
+Sin descripción
+
+---
+
+## #6: other attempt with new maven.yml
+**Creado:** 2024-07-22T11:22:12+00:00
+**Cerrado:** 2024-07-22T11:22:17+00:00
+
+Sin descripción
+
+---
+
+## #5: maven.yml changed
+**Creado:** 2024-07-22T11:16:52+00:00
+**Cerrado:** 2024-07-22T11:16:59+00:00
+
+Sin descripción
+
+---
+
+## #4: Send Bono added
+**Creado:** 2024-07-22T10:57:48+00:00
+**Cerrado:** 2024-07-22T10:57:56+00:00
+
+Sin descripción
+
+---
+
+## #3: Deploy name changed
+**Creado:** 2024-07-22T01:05:57+00:00
+**Cerrado:** 2024-07-22T01:06:03+00:00
+
+Sin descripción
+
+---
+
+## #2: Deploy name changed
+**Creado:** 2024-07-22T01:01:08+00:00
+**Cerrado:** 2024-07-22T01:01:13+00:00
+
+Sin descripción
+
+---
+
+## #1: 2024 07 19 going to gateway
+**Creado:** 2024-07-21T23:51:31+00:00
+**Cerrado:** 2024-07-21T23:51:37+00:00
+
+Sin descripción
+
+---
+
