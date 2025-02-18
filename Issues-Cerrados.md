@@ -1,5 +1,17 @@
 # Issues Cerrados - Servicio de Reportes
 
+## #25: 2025 01 21 add comparaciones de codigos
+**Creado:** 2025-02-18T16:42:19+00:00
+**Cerrado:** 2025-02-18T16:43:20+00:00
+
+**Milestone:** Migración de reportes
+
+**Labels:** enhancement
+
+Sin descripción
+
+---
+
 ## #24: fix(docs): corrige URLs de documentación en README
 **Creado:** 2025-02-16T16:49:58+00:00
 **Cerrado:** 2025-02-16T16:50:09+00:00
