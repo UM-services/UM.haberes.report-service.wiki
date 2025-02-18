@@ -1,5 +1,17 @@
 # Issues Cerrados - Servicio de Reportes
 
+## #26: add FusionDocente Controller and Service
+**Creado:** 2025-02-18T16:46:28+00:00
+**Cerrado:** 2025-02-18T16:46:40+00:00
+
+**Milestone:** Migración de reportes
+
+**Labels:** enhancement
+
+Sin descripción
+
+---
+
 ## #25: 2025 01 21 add comparaciones de codigos
 **Creado:** 2025-02-18T16:42:19+00:00
 **Cerrado:** 2025-02-18T16:43:20+00:00
