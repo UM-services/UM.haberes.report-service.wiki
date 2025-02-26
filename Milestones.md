@@ -21,3 +21,10 @@
 
 ---
 
+## Bonos de Sueldos
+**Estado:** open
+
+**Descripción:** Sin descripción
+
+---
+
