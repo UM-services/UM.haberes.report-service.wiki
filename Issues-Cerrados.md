@@ -1,5 +1,17 @@
 # Issues Cerrados - Servicio de Reportes
 
+## #31: achica la letra del aporte jubilatorio
+**Creado:** 2025-02-26T20:03:58+00:00
+**Cerrado:** 2025-02-26T20:04:27+00:00
+
+**Milestone:** Bonos de Sueldos
+
+**Labels:** enhancement
+
+Sin descripción
+
+---
+
 ## #30: refactor: mejorar formato del recibo y manejo de nulos
 **Creado:** 2025-02-26T18:51:54+00:00
 **Cerrado:** 2025-02-26T18:53:12+00:00
