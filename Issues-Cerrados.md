@@ -1,5 +1,17 @@
 # Issues Cerrados - Servicio de Reportes
 
+## #34: 2025 03 25 docente designacion
+**Creado:** 2025-04-06T11:12:03+00:00
+**Cerrado:** 2025-04-06T11:15:12+00:00
+
+**Milestone:** Migración de reportes
+
+**Labels:** enhancement
+
+Sin descripción
+
+---
+
 ## #33: docs: actualización de versiones y mejora de documentación
 **Creado:** 2025-03-29T14:52:03+00:00
 **Cerrado:** 2025-03-29T14:53:05+00:00
