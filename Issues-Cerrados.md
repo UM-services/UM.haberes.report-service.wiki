@@ -1,5 +1,20 @@
 # Issues Cerrados - Servicio de Reportes
 
+## #35: Creacion del reporte Novedades docentes pendientes
+**Creado:** 2025-04-13T14:44:56+00:00
+**Cerrado:** 2025-04-19T22:52:37+00:00
+
+**Milestone:** Migración de reportes
+
+**Labels:** enhancement
+
+# Creacion del reporte Novedades docentes pendientes
+
+## Descripción
+Se ha creado el reporte de novedades docentes pendientes
+
+---
+
 ## #34: 2025 03 25 docente designacion
 **Creado:** 2025-04-06T11:12:03+00:00
 **Cerrado:** 2025-04-06T11:15:12+00:00
